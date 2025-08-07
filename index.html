@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="full-container">
+      <img src="light.png" width="40px" alt="" class="theme" />
+      <div class="content">Contact Form</div>
+      <form onreset="handleReset()" onsubmit="return handleSubmit(event)">
+        <input type="text" placeholder="Company Name*" id="cname" />
+        <div class="error-cname"></div>
+        <select name="title-name" id="title">
+          <option value="Mr">Mr.</option>
+          <option value="Ms">Ms.</option>
+          <option value="Mrs">Mrs.</option>
+          <option value="Miss">Miss.</option>
+          <option value="Dr">Dr.</option>
+          <option value="Prof">Prof.</option>
+        </select>
+        <div class="name">
+          <div class="name-style">
+            <input type="text" placeholder="First Name*" id="fname" />
+            <div class="error-fname"></div>
+          </div>
+          <div class="name-style">
+            <input type="text" placeholder="Middle Name(if any)" id="mname" />
+            <div class="error-mname"></div>
+          </div>
+          <div class="name-style">
+            <input type="text" placeholder="Last Name*" id="lname" />
+            <div class="error-lname"></div>
+          </div>
+        </div>
+        <input type="text" placeholder="Email*" id="mail" />
+        <div class="error-mail"></div>
+        <input type="text" placeholder="Address" id="address" />
+        <div class="error-address"></div>
+        <input type="number" placeholder="Contact No.*" id="phone" />
+        <div class="error-phone"></div>
+        <button type="submit" id="submit">Submit</button>
+        <button type="reset" id="reset">Reset</button>
+      </form>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

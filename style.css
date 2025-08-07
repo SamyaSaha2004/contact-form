@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* outline: 1px solid red; */
+  transition: 0.3s ease;
+}
+
+body {
+  background: #000;
+  transition: 0.3s ease;
+}
+
+.full-container {
+  width: 90%;
+  max-width: 1600px;
+  margin: 0px auto;
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 30px;
+  position: relative;
+}
+
+.theme {
+  position: absolute;
+  top: 4%;
+  right: 1%;
+  cursor: pointer;
+}
+
+select {
+  font-size: 18px;
+  background: #000;
+  color: aliceblue;
+  height: 40px;
+  outline: none;
+  border: none;
+  border-bottom: 2px solid aquamarine;
+  margin: 15px 0px;
+}
+
+.content {
+  font-size: 100px;
+  color: aquamarine;
+  width: 25%;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input {
+  border: none;
+  outline: none;
+  border-bottom: 2px solid aquamarine;
+  height: 40px;
+  margin: 15px 0px;
+  font-size: 20px;
+  background: #000;
+  color: aliceblue;
+  width: 100%;
+}
+
+.name {
+  display: flex;
+  /* width: 50%; */
+  gap: 10px;
+}
+
+::placeholder {
+  font-size: 18px;
+}
+
+#submit {
+  border: 2px solid aquamarine;
+  background: black;
+  color: rgb(131, 167, 245);
+  height: 40px;
+  border-radius: 10px;
+  margin: 8px 0px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#submit:hover,
+#reset:hover {
+  scale: 1.02;
+  background: rgb(41, 41, 41);
+}
+
+#reset {
+  border: 2px solid aquamarine;
+  background: black;
+  color: rgb(246, 135, 135);
+  height: 40px;
+  border-radius: 10px;
+  margin: 8px 0px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+@media (max-width: 1124px) {
+  .full-container {
+    flex-direction: column;
+    width: 70%;
+  }
+
+  .content {
+    width: 100%;
+  }
+}
+
+@media (max-width: 750px) {
+  .content {
+    font-size: 70px;
+    text-align: center;
+  }
+
+  .full-container {
+    align-items: center;
+  }
+
+  .name {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .theme {
+    position: absolute;
+    top: 10%;
+    right: -10%;
+    cursor: pointer;
+  }
+}
